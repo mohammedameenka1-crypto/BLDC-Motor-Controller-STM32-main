@@ -83,7 +83,7 @@ Default net class: 0.25 mm track, 1.0 mm via / 0.4 mm drill, 0.24 mm clearance.
 Requires **KiCad 10.0 or newer** (file format version `20260206`).
 
 ```bash
-git clone https://github.com/yussufadel8/BLDC-Motor-Controller-STM32.git
+git clone https://github.com/mohammedameenka1-crypto/BLDC-Motor-Controller-STM32-main.git
 cd BLDC-Motor-Controller-STM32
 kicad BLDC_Project.kicad_pro
 ```
